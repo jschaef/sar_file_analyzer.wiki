@@ -3,12 +3,18 @@
 ### Change the admin password first   
 The password is stored within the small local sqlite database. The password is encrypted.  
 
+***
+
 ![Change Password](https://github.com/jschaef/sar_file_analyzer/blob/main/code/wiki_pictures/change_password.png)   
+
+***
    
 ### Upload your first sar file   
 Hereafter you can start by uploading a sar file. 
 
 ![Upload](https://github.com/jschaef/sar_file_analyzer/blob/main/code/wiki_pictures/upload_sarfile.png)
+
+***
 
 ### Start analyzing your file   
 Have a first rough overview about metrics of your file.   
@@ -21,9 +27,13 @@ used.
 
 ![Analyze your SAR file](https://github.com/jschaef/sar_file_analyzer/blob/main/code/wiki_pictures/analyze_first_sar_file_overview.png)
 
+***
+
 ### Choose which metrics to display
 
 ![Select Metrics](https://github.com/jschaef/sar_file_analyzer/blob/main/code/wiki_pictures/select_headers2_display.png)
+
+***
 
 ### Have a rough graphical overview 
 
