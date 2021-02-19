@@ -1,4 +1,5 @@
 # Header and Metrics Management
+**This page will be shown to admin roles only**
 ## Header
 SAR table headers needs to be translated into a more user friendly view. This is mostly used in selection boxes.
 The information will be stored within the local sqlite database (_data.db_)
