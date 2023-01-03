@@ -10,7 +10,12 @@ The password is stored encrypted within a small local sqlite database. The initi
 ***
    
 ### Upload your first sar file   
-Hereafter you can start by uploading a sar file. 
+Hereafter you can start by uploading a sar file. The sar file must be in ascii format at the moment.
+To generate it from a binaray sa file execute something like:
+
+```
+unset LANG; sar -A -t -f <sa file> > <outputfile>
+```
 
 ![Upload](https://github.com/jschaef/sar_file_analyzer/blob/main/code/wiki_pictures/upload_sarfile.png)
 
