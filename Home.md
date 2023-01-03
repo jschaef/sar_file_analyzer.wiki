@@ -1,7 +1,7 @@
 # Welcome to the sar_file_analyzer wiki!
 ## Getting Started
 ### Change the admin password first   
-The password is stored within the small local sqlite database. The initial password is password. The password is encrypted.  
+The password is stored encrypted within a small local sqlite database. The initial password is password.  
 
 ***
 
