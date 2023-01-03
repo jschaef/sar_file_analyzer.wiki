@@ -1,5 +1,12 @@
 # Welcome to the sar_file_analyzer wiki!
 ## Getting Started
+When opening the web page a login screen will be presented. Type in username and password as displayed below.
+
+***
+
+![Login](https://github.com/jschaef/sar_file_analyzer/blob/main/code/wiki_pictures/login.png)
+
+***
 ### Change the admin password first   
 The password is stored encrypted within a small local sqlite database. The initial password is password.  
 
@@ -10,12 +17,17 @@ The password is stored encrypted within a small local sqlite database. The initi
 ***
    
 ### Upload your first sar file   
+on the top "Tasks" bar click on "Manage Sar Files" and choose "Add Sar Files" on the scroll menu. 
 Hereafter you can start by uploading a sar file. The sar file must be in ascii format at the moment.
 To generate it from a binaray sa file execute something like:
 
 ```
 unset LANG; sar -A -t -f <sa file> > <outputfile>
 ```
+
+Now after choosing the file in the download manager click on submit and the sar file will be uploaded,
+checked for validity and renamed. The new name will be generated like <code> \<date_of_upload\>\_\<hostname\>\_\<sar file creation date\> </code> as displayed below:
+
 
 ![Upload](https://github.com/jschaef/sar_file_analyzer/blob/main/code/wiki_pictures/upload_sarfile.png)
 
