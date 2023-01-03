@@ -1,6 +1,6 @@
 # Page under Construction !!!
 The general design of the app has changed. Therefor images and instructions need to be adopted.
-This process will not happen at once but if I'm have time it will be done in between.
+This process will not happen at once but if I'm having time it will be done in between.
 
 ***
 
