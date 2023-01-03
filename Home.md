@@ -2,6 +2,8 @@
 The general design of the app has changed. Therefor images and instructions need to be adopted.
 This process will not happen at once but if I'm have time it will be done in between.
 
+***
+
 # Welcome to the sar_file_analyzer wiki!
 ## Getting Started
 When opening the web page a login screen will be presented. Type in username and password as displayed below.
