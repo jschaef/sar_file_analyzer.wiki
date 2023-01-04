@@ -17,6 +17,7 @@ ___Show interface details for eth0:___
 
 ***
 ## Looking into a specific metric
+If you are interested into a specific metric of a certain sar section:   
 Choose "Details" from the selectbox below "Detailed Metrics View" (default value).
 Choose the sar section (and optional device) and the metric of interest in the left sidebar
 
