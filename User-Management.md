@@ -1,8 +1,12 @@
 # There is a simple user management
 **This page will be shown to admin roles only**   
 
-Different Users are necessary to display only sar metrics which belongs to a certain user.   
-This might be necessary in case where multiple users are using this app concurrently.
+Different Users are necessary to display only sar metrics which belongs to a certain user and prevent them from
+deleting or overwriting files from other users.   
+The user management page 
+* allows for changing a password in case it has been forgotten
+* deleting a user
+* displaying all users
 
 ***
    
