@@ -1,4 +1,4 @@
-[Home](https://github.com/jschaef/sar_file_analyzer/wiki)
+[Start Page](https://github.com/jschaef/sar_file_analyzer/wiki)
 
 [Graphical Analyzes Sar Section](https://github.com/jschaef/sar_file_analyzer/wiki/Graphical-Analyzes-Sar-Section)
 
