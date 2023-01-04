@@ -1,4 +1,4 @@
-# Show graphs and tables for specific metrics
+# Show graphs and tables for specific sections and metrics
 In contrast to the initial summary page you can directly start to look into a specific sar section or
 sar metric.
 
