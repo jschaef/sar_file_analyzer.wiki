@@ -8,10 +8,10 @@ Choose "Summary" from the selectbox below "Detailed Metrics View"
 Choose the sar section (and optional device) in the left sidebar
 All metrics from the selected section will be displayed in diagram as in data.
 
-Show memory details:
+___Show memory details:___
 ![Metrics1](https://github.com/jschaef/sar_file_analyzer/blob/main/code/wiki_pictures/detailed_metrics_summary.png)
 
-Show interface details for eth0:
+___Show interface details for eth0:___
 ![Metrics2](https://github.com/jschaef/sar_file_analyzer/blob/main/code/wiki_pictures/detailed_metrics_summary_iface-eth0.png)
 
 
@@ -20,7 +20,7 @@ Show interface details for eth0:
 Choose "Details" from the selectbox below "Detailed Metrics View" (default value).
 Choose the sar section (and optional device) and the metric of interest in the left sidebar
 
-Show txkB/s for interface eth0:
+___Show txkB/s for interface eth0:___
 ![Metrics2](https://github.com/jschaef/sar_file_analyzer/blob/main/code/wiki_pictures/detailed_metrics_details_iface-eth0.png)
 
 As for the first page more details as raw sar data, man pages and so on can be shown by clicking on the respective icons 
