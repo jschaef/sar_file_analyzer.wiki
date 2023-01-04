@@ -5,4 +5,4 @@ Therefor this page could be very helpful. Just choose as many pior uploaded sar 
 Under the hood date and time of one arbitrary system will be used to produce a layered chart for different dates.
 
 ___Show CPU all %usr:___
-![Multiple 1](https://github.com/jschaef/sar_file_analyzer/blob/main/code/wiki_pictures/multiple_files.png)
+![Multiple files](https://github.com/jschaef/sar_file_analyzer/blob/main/code/wiki_pictures/multiple_files.png)
