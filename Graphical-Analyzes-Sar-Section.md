@@ -12,12 +12,6 @@ Show memory details:
 Show interface details for eth0:
 ![Metrics2](https://github.com/jschaef/sar_file_analyzer/blob/main/code/wiki_pictures/detailed_metrics_summary_iface-eth0.png)
 
+As for the first page more details as raw sar data, man pages and so on can be shown by clicking on the respective icons 
+above the diagrams.
 ***
-
-## Choose one metric only by clicking on the legend
-![Metrics3](https://github.com/jschaef/sar_file_analyzer/blob/main/code/wiki_pictures/show_metrics3.png)
-
-***
-
-## Show the explanation from the man page by selecting "Show Metric Description from man page" in the sidebar
-![Metrics4](https://github.com/jschaef/sar_file_analyzer/blob/main/code/wiki_pictures/show_metrics4.png)
