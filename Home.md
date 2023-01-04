@@ -70,10 +70,10 @@ Finally the choosen diagrams will be shown after submit:
 When clicking on the icons above a diagram other data as raw sar data, man pages for the metrics choosen and
 more can be shown. Just try it out.
 
-Display data:
+___Display data:___
 
 ![Diagrams](https://github.com/jschaef/sar_file_analyzer/blob/main/code/wiki_pictures/show_diagrams_data.png)
 
-Display man page:
+___Display man pages:___
 
 ![](https://github.com/jschaef/sar_file_analyzer/blob/main/code/wiki_pictures/show_diagrams_man-page.png)
