@@ -1,6 +1,6 @@
 [Home](https://github.com/jschaef/sar_file_analyzer/wiki)
 
-[Graphical Analyzes Sar Section](https://github.com/jschaef/sar_file_analyzer/wiki/Graphical-Analyzes-Summary)
+[Graphical Analyzes Sar Section](https://github.com/jschaef/sar_file_analyzer/wiki/Graphical-Analyzes-Sar-Section)
 
 [Detailed Metric View](https://github.com/jschaef/sar_file_analyzer/wiki/Detailed-Metric-View)
 
