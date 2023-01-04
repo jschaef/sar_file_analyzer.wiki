@@ -14,8 +14,7 @@ Show memory details:
 Show interface details for eth0:
 ![Metrics2](https://github.com/jschaef/sar_file_analyzer/blob/main/code/wiki_pictures/detailed_metrics_summary_iface-eth0.png)
 
-As for the first page more details as raw sar data, man pages and so on can be shown by clicking on the respective icons 
-above the diagrams.
+
 ***
 ## Looking into a specific metric
 Choose "Details" from the selectbox below "Detailed Metrics View" (default value).
@@ -23,3 +22,6 @@ Choose the sar section (and optional device) and the metric of interest in the l
 
 Show txkB/s for interface eth0:
 ![Metrics2](https://github.com/jschaef/sar_file_analyzer/blob/main/code/wiki_pictures/detailed_metrics_details_iface-eth0.png)
+
+As for the first page more details as raw sar data, man pages and so on can be shown by clicking on the respective icons 
+above the diagrams.
