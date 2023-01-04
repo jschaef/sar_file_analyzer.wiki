@@ -51,15 +51,29 @@ used.
 ![Analyze your SAR file](https://github.com/jschaef/sar_file_analyzer/blob/main/code/wiki_pictures/analyze_first_sar_file_overview.png)
 
 ***
-
 ### Choose which metrics to display
+When clicking on below submit button graphs for 5 standard sar sections will be displayed. However you can customize
+which sections you want to see and if desired the time frame can be selected for which the graphs should be displayed.
+The app will parse for the available sar sections and will only display the sections found in the "Choose SAR Metrics"
+selectbox 
+
 
 ![Select Metrics](https://github.com/jschaef/sar_file_analyzer/blob/main/code/wiki_pictures/select_headers2_display.png)
 
-***
-
-### Have a rough graphical overview 
+Finally the choosen diagrams will be shown after submit:
 
 ![Diagrams](https://github.com/jschaef/sar_file_analyzer/blob/main/code/wiki_pictures/show_diagrams.png)
 
-![](https://github.com/jschaef/sar_file_analyzer/blob/main/code/wiki_pictures/show_more_diagrams.png)
+***
+
+### Show other details
+When clicking on the icons above a diagram other data as raw sar data, man pages for the metrics choosen and
+more can be shown. Just try it out.
+
+Display data:
+
+![Diagrams](https://github.com/jschaef/sar_file_analyzer/blob/main/code/wiki_pictures/show_diagrams_data.png)
+
+Display man page:
+
+![](https://github.com/jschaef/sar_file_analyzer/blob/main/code/wiki_pictures/show_diagrams_man-page.png)
