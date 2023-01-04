@@ -5,7 +5,7 @@ Different Users are necessary to display only sar metrics which belongs to a cer
 deleting or overwriting files from other users.   
 The user management page 
 * allows for changing a password in case it has been forgotten
-* subscribing to either the user or the admin role
+* subscribing users to either the user or the admin role
 * deleting a user
 * displaying all users
 
