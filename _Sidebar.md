@@ -1,6 +1,6 @@
 [Start Page](https://github.com/jschaef/sar_file_analyzer/wiki)
 
-[Graphical Analyzes Sar Section](https://github.com/jschaef/sar_file_analyzer/wiki/Graphical-Analyzes-Sar-Section)
+[Graphical Analyses Sar Section](https://github.com/jschaef/sar_file_analyzer/wiki/Graphical-Analyses-Sar-Section)
 
 [Compare Same Metric on Multiple Files](https://github.com/jschaef/sar_file_analyzer/wiki/Compare-same-metric-on-multiple-files)
 
